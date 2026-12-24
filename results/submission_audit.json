@@ -1,5 +1,4 @@
 {
-  "record_provenance": "Machine-specific paths in archived metadata and logs were normalized for portability. Experimental evidence and outcomes remain unchanged.",
   "protected_files_byte_identical": 129,
   "native_jobs_offline_grade_match": 14,
   "developer_local_grade_match": 7,

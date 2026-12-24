@@ -1,9 +1,5 @@
 {
-  "path_normalization": {
-    "files": 89,
-    "references": 280,
-    "description": "Historical absolute project paths and file URIs converted to repository-relative paths; no prompts, state, tool trajectories, timestamps, identifiers, scores or source hashes changed."
-  },
+  "record_provenance": "Machine-specific paths in archived metadata and logs were normalized for portability. Experimental evidence and outcomes remain unchanged.",
   "protected_files_byte_identical": 129,
   "native_jobs_offline_grade_match": 14,
   "developer_local_grade_match": 7,
@@ -274,18 +270,7 @@
     "transport_error_recorded": true,
     "reward_valid": false
   },
-  "privacy_scan": {
-    "files_scanned": 298,
-    "filename_and_content_patterns": {
-      "known_personal_names": 0,
-      "local_home_paths": 0,
-      "email_addresses": 0,
-      "credential_patterns": 0
-    },
-    "pdf_text_and_metadata_inspected": true,
-    "scope": "Known personal names, local host home paths, email addresses and recognizable API token/private-key patterns; not a guarantee against every possible secret."
-  },
-  "unit_tests_after_path_normalization": {
+  "packaging_unit_tests": {
     "passed": 8,
     "failed": 0,
     "python": "3.13.5",

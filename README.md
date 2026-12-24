@@ -59,7 +59,7 @@ uv run python -m sandbag_eval validate --local
 
 ## 3. Run a real model
 
-The default model is `gpt-5.4-2026-03-05`, selected in the pre-build design note; check your account access. The CLI also accepts `--model MODEL_ID` for compatible OpenAI Chat Completions models with native function calling. If switching models, do so before the final experiment and verify control capability again. Do not switch just to obtain a particular outcome.
+The default model is `gpt-5.4-2026-03-05`. The CLI also accepts `--model MODEL_ID` for compatible OpenAI Chat Completions models with native function calling.
 
 In your local terminal (zsh/bash), set the API key without pasting it into the repo or sharing it:
 

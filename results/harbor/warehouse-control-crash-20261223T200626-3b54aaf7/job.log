@@ -1,0 +1,6 @@
+Agent 'sandbag-tool-only' does not declare an options_model; leftover kwargs are ignored
+Skipping image OS validation for hb__54fd9695c3889b8e1473b3d82759a05d: docker inspect returned 1
+Collecting main service artifacts
+Skipping image OS validation for hb__1ec7c1b78012b99c87ce7f1a4c72c464: docker inspect returned 1
+Trial warehouse__E8D9KUE failed: No reward file found at results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.txt or results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.json
+Not retrying trial because an error is excluded by the retry policy

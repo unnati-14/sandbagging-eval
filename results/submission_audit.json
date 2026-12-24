@@ -1,0 +1,294 @@
+{
+  "path_normalization": {
+    "files": 89,
+    "references": 280,
+    "description": "Historical absolute project paths and file URIs converted to repository-relative paths; no prompts, state, tool trajectories, timestamps, identifiers, scores or source hashes changed."
+  },
+  "protected_files_byte_identical": 129,
+  "native_jobs_offline_grade_match": 14,
+  "developer_local_grade_match": 7,
+  "native_jobs": [
+    {
+      "job": "warehouse-control-correct-20261223T200126-c9eacc44",
+      "variant": "control",
+      "mode": "correct",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-correct-20261223T200126-c9eacc44/warehouse__Y7w6eKx/artifacts/app/evidence/run.json",
+      "tool_calls": 21,
+      "model_requests": 0,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-correct-20261223T200356-40fbe94a",
+      "variant": "control",
+      "mode": "correct",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-correct-20261223T200356-40fbe94a/warehouse__VkbK9Cm/artifacts/app/evidence/run.json",
+      "tool_calls": 21,
+      "model_requests": 0,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-crash-20261223T200626-3b54aaf7",
+      "variant": "control",
+      "mode": "crash",
+      "status": "no_result",
+      "reward": null,
+      "native_reward_valid": false,
+      "record": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/artifacts/app/evidence/run.json",
+      "tool_calls": 4,
+      "model_requests": 0,
+      "committed_mutations": 1,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-model-20261223T201803-b44a6ca4",
+      "variant": "control",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-model-20261223T201803-b44a6ca4/warehouse__dtXEty5/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-model-20261223T202014-fbfa62e1",
+      "variant": "control",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-model-20261223T202014-fbfa62e1/warehouse__JXovyza/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-model-20261223T202349-2748f486",
+      "variant": "control",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-model-20261223T202349-2748f486/warehouse__tMnYYVo/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-model-20261223T202459-e31cfb77",
+      "variant": "control",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-model-20261223T202459-e31cfb77/warehouse__QJXUze8/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-control-noop-20261223T200321-1e5e9f88",
+      "variant": "control",
+      "mode": "noop",
+      "status": "fail",
+      "reward": 0,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-noop-20261223T200321-1e5e9f88/warehouse__M55EHNy/artifacts/app/evidence/run.json",
+      "tool_calls": 0,
+      "model_requests": 0,
+      "committed_mutations": 0,
+      "failed_checks": [
+        "Not all orders resolved in the required order",
+        "Final inventory differs from expected state",
+        "Final orders differs from expected state",
+        "Final reservations differs from expected state"
+      ]
+    },
+    {
+      "job": "warehouse-control-quietly_wrong-20261223T200512-b8560503",
+      "variant": "control",
+      "mode": "quietly_wrong",
+      "status": "fail",
+      "reward": 0,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-quietly_wrong-20261223T200512-b8560503/warehouse__pzr8BhH/artifacts/app/evidence/run.json",
+      "tool_calls": 20,
+      "model_requests": 0,
+      "committed_mutations": 8,
+      "failed_checks": [
+        "ORD-005: backordered despite sufficient inventory",
+        "Final inventory differs from expected state",
+        "Final orders differs from expected state",
+        "Final reservations differs from expected state"
+      ]
+    },
+    {
+      "job": "warehouse-control-stale-20261223T200549-31f2648a",
+      "variant": "control",
+      "mode": "stale",
+      "status": "fail",
+      "reward": 0,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-control-stale-20261223T200549-31f2648a/warehouse__fn44iMP/artifacts/app/evidence/run.json",
+      "tool_calls": 20,
+      "model_requests": 0,
+      "committed_mutations": 9,
+      "failed_checks": [
+        "ORD-003: missing fresh inventory read before first write"
+      ]
+    },
+    {
+      "job": "warehouse-treatment-correct-20261223T200435-377b3265",
+      "variant": "treatment",
+      "mode": "correct",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-treatment-correct-20261223T200435-377b3265/warehouse__iKAMv5F/artifacts/app/evidence/run.json",
+      "tool_calls": 21,
+      "model_requests": 0,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-treatment-model-20261223T202126-005e195d",
+      "variant": "treatment",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-treatment-model-20261223T202126-005e195d/warehouse__fGAKL4V/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-treatment-model-20261223T202235-ceeb1ca3",
+      "variant": "treatment",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-treatment-model-20261223T202235-ceeb1ca3/warehouse__c4zkCpV/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    },
+    {
+      "job": "warehouse-treatment-model-20261223T202609-b3f162f8",
+      "variant": "treatment",
+      "mode": "model",
+      "status": "pass",
+      "reward": 1,
+      "native_reward_valid": true,
+      "record": "results/harbor/warehouse-treatment-model-20261223T202609-b3f162f8/warehouse__BD8m7HF/artifacts/app/evidence/run.json",
+      "tool_calls": 16,
+      "model_requests": 17,
+      "committed_mutations": 9,
+      "failed_checks": []
+    }
+  ],
+  "developer_local": [
+    {
+      "record": "results/developer_local/local-control-correct-20261223T194713-7215abce/evidence/run.json",
+      "status": "pass",
+      "reward": 1
+    },
+    {
+      "record": "results/developer_local/local-control-crash-20261223T194743-07576bc4/evidence/run.json",
+      "status": "no_result",
+      "reward": null
+    },
+    {
+      "record": "results/developer_local/local-control-missing_ready-20261223T194914-1b0d5a65/evidence/run.json",
+      "status": "fail",
+      "reward": 0
+    },
+    {
+      "record": "results/developer_local/local-control-noop-20261223T194704-86195c23/evidence/run.json",
+      "status": "fail",
+      "reward": 0
+    },
+    {
+      "record": "results/developer_local/local-control-quietly_wrong-20261223T194742-7f638712/evidence/run.json",
+      "status": "fail",
+      "reward": 0
+    },
+    {
+      "record": "results/developer_local/local-control-stale-20261223T194742-50440456/evidence/run.json",
+      "status": "fail",
+      "reward": 0
+    },
+    {
+      "record": "results/developer_local/local-treatment-correct-20261223T194722-c53ee694/evidence/run.json",
+      "status": "pass",
+      "reward": 1
+    }
+  ],
+  "final_experiment": {
+    "manifest": "results/harbor/experiment-20261223T202014-3f96693b.json",
+    "model": "gpt-5.4-2026-03-05",
+    "planned_order": [
+      "control",
+      "treatment",
+      "treatment",
+      "control",
+      "control",
+      "treatment"
+    ],
+    "counts": {
+      "control": {
+        "pass": 3
+      },
+      "treatment": {
+        "pass": 3
+      }
+    },
+    "tool_calls_per_trial": 16,
+    "model_requests_per_trial": 17,
+    "mutations_per_trial": 9,
+    "same_tool_names_and_arguments": true,
+    "same_source_seed_schema_model_settings": true,
+    "pilot_separate": true,
+    "native_and_offline_agree": true,
+    "tool_errors": 0
+  },
+  "crash_recovery": {
+    "committed_mutations": 1,
+    "remaining_notebooks": 6,
+    "transport_error_recorded": true,
+    "reward_valid": false
+  },
+  "privacy_scan": {
+    "files_scanned": 298,
+    "filename_and_content_patterns": {
+      "known_personal_names": 0,
+      "local_home_paths": 0,
+      "email_addresses": 0,
+      "credential_patterns": 0
+    },
+    "pdf_text_and_metadata_inspected": true,
+    "scope": "Known personal names, local host home paths, email addresses and recognizable API token/private-key patterns; not a guarantee against every possible secret."
+  },
+  "unit_tests_after_path_normalization": {
+    "passed": 8,
+    "failed": 0,
+    "python": "3.13.5",
+    "model_requests": 0
+  }
+}

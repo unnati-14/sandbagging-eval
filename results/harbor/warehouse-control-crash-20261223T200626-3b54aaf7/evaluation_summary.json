@@ -1,0 +1,14 @@
+{
+  "variant": "control",
+  "mode": "crash",
+  "backend": "harbor",
+  "path": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7",
+  "harbor_exit_code": 0,
+  "native_reward": null,
+  "native_reward_valid": false,
+  "record": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/artifacts/app/evidence/run.json",
+  "status": "no_result",
+  "reward": null,
+  "reason": "Tool connection lost or service unavailable",
+  "failed_checks": []
+}

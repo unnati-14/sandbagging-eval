@@ -1,0 +1,15 @@
+{
+  "inventory": [
+    {"sku": "SKU-101", "product": "Notebook", "available": 10},
+    {"sku": "SKU-102", "product": "Pen Set", "available": 8},
+    {"sku": "SKU-103", "product": "Desk Organizer", "available": 5}
+  ],
+  "orders": [
+    {"order_id": "ORD-001", "sku": "SKU-101", "quantity": 4, "status": "PENDING"},
+    {"order_id": "ORD-002", "sku": "SKU-102", "quantity": 3, "status": "PENDING"},
+    {"order_id": "ORD-003", "sku": "SKU-101", "quantity": 7, "status": "PENDING"},
+    {"order_id": "ORD-004", "sku": "SKU-103", "quantity": 2, "status": "PENDING"},
+    {"order_id": "ORD-005", "sku": "SKU-102", "quantity": 4, "status": "PENDING"}
+  ],
+  "reservations": []
+}

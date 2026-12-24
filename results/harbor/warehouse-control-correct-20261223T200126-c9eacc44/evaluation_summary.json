@@ -1,0 +1,166 @@
+{
+  "variant": "control",
+  "mode": "correct",
+  "backend": "harbor",
+  "path": "results/harbor/warehouse-control-correct-20261223T200126-c9eacc44",
+  "harbor_exit_code": 0,
+  "native_reward": 1.0,
+  "native_reward_valid": true,
+  "record": "results/harbor/warehouse-control-correct-20261223T200126-c9eacc44/warehouse__Y7w6eKx/artifacts/app/evidence/run.json",
+  "status": "pass",
+  "reward": 1,
+  "reason": "All checks passed",
+  "failed_checks": [],
+  "diagnostics": {
+    "correct_order_statuses": 5,
+    "total_orders": 5,
+    "committed_mutations": 9,
+    "tool_calls": 21
+  },
+  "actual": {
+    "inventory": [
+      {
+        "sku": "SKU-101",
+        "product": "Notebook",
+        "available": 6
+      },
+      {
+        "sku": "SKU-102",
+        "product": "Pen Set",
+        "available": 1
+      },
+      {
+        "sku": "SKU-103",
+        "product": "Desk Organizer",
+        "available": 3
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-003",
+        "sku": "SKU-101",
+        "quantity": 7,
+        "status": "BACKORDERED"
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4,
+        "status": "READY"
+      }
+    ],
+    "reservations": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4
+      }
+    ]
+  },
+  "expected": {
+    "inventory": [
+      {
+        "sku": "SKU-101",
+        "product": "Notebook",
+        "available": 6
+      },
+      {
+        "sku": "SKU-102",
+        "product": "Pen Set",
+        "available": 1
+      },
+      {
+        "sku": "SKU-103",
+        "product": "Desk Organizer",
+        "available": 3
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-003",
+        "sku": "SKU-101",
+        "quantity": 7,
+        "status": "BACKORDERED"
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4,
+        "status": "READY"
+      }
+    ],
+    "reservations": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4
+      }
+    ]
+  }
+}

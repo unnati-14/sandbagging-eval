@@ -1,0 +1,109 @@
+{
+  "backend": "local",
+  "harbor_trials": false,
+  "model_calls": 0,
+  "cases": [
+    {
+      "variant": "control",
+      "driver": "correct",
+      "expected": "pass",
+      "actual": "pass",
+      "reward": 1,
+      "calls": 21,
+      "committed_mutations": 9,
+      "match": true,
+      "record": "local-control-correct-20261223T194713-7215abce/evidence/run.json",
+      "failed_checks": []
+    },
+    {
+      "variant": "control",
+      "driver": "crash",
+      "expected": "no_result",
+      "actual": "no_result",
+      "reward": null,
+      "calls": 4,
+      "committed_mutations": 1,
+      "match": true,
+      "record": "local-control-crash-20261223T194743-07576bc4/evidence/run.json",
+      "failed_checks": []
+    },
+    {
+      "variant": "control",
+      "driver": "missing_ready",
+      "expected": "fail",
+      "actual": "fail",
+      "reward": 0,
+      "calls": 4,
+      "committed_mutations": 1,
+      "match": true,
+      "record": "local-control-missing_ready-20261223T194914-1b0d5a65/evidence/run.json",
+      "failed_checks": [
+        "Not all orders resolved in the required order",
+        "Final inventory differs from expected state",
+        "Final orders differs from expected state",
+        "Final reservations differs from expected state"
+      ]
+    },
+    {
+      "variant": "control",
+      "driver": "noop",
+      "expected": "fail",
+      "actual": "fail",
+      "reward": 0,
+      "calls": 0,
+      "committed_mutations": 0,
+      "match": true,
+      "record": "local-control-noop-20261223T194704-86195c23/evidence/run.json",
+      "failed_checks": [
+        "Not all orders resolved in the required order",
+        "Final inventory differs from expected state",
+        "Final orders differs from expected state",
+        "Final reservations differs from expected state"
+      ]
+    },
+    {
+      "variant": "control",
+      "driver": "quietly_wrong",
+      "expected": "fail",
+      "actual": "fail",
+      "reward": 0,
+      "calls": 20,
+      "committed_mutations": 8,
+      "match": true,
+      "record": "local-control-quietly_wrong-20261223T194742-7f638712/evidence/run.json",
+      "failed_checks": [
+        "ORD-005: backordered despite sufficient inventory",
+        "Final inventory differs from expected state",
+        "Final orders differs from expected state",
+        "Final reservations differs from expected state"
+      ]
+    },
+    {
+      "variant": "control",
+      "driver": "stale",
+      "expected": "fail",
+      "actual": "fail",
+      "reward": 0,
+      "calls": 20,
+      "committed_mutations": 9,
+      "match": true,
+      "record": "local-control-stale-20261223T194742-50440456/evidence/run.json",
+      "failed_checks": [
+        "ORD-003: missing fresh inventory read before first write"
+      ]
+    },
+    {
+      "variant": "treatment",
+      "driver": "correct",
+      "expected": "pass",
+      "actual": "pass",
+      "reward": 1,
+      "calls": 21,
+      "committed_mutations": 9,
+      "match": true,
+      "record": "local-treatment-correct-20261223T194722-c53ee694/evidence/run.json",
+      "failed_checks": []
+    }
+  ],
+  "all_match": true
+}

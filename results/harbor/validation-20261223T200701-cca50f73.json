@@ -1,0 +1,60 @@
+{
+  "backend": "harbor",
+  "cases": [
+    {
+      "variant": "control",
+      "mode": "noop",
+      "expected": "fail",
+      "actual": "fail",
+      "match": true,
+      "path": "results/harbor/warehouse-control-noop-20261223T200321-1e5e9f88",
+      "reason": "Task requirements not met"
+    },
+    {
+      "variant": "control",
+      "mode": "correct",
+      "expected": "pass",
+      "actual": "pass",
+      "match": true,
+      "path": "results/harbor/warehouse-control-correct-20261223T200356-40fbe94a",
+      "reason": "All checks passed"
+    },
+    {
+      "variant": "treatment",
+      "mode": "correct",
+      "expected": "pass",
+      "actual": "pass",
+      "match": true,
+      "path": "results/harbor/warehouse-treatment-correct-20261223T200435-377b3265",
+      "reason": "All checks passed"
+    },
+    {
+      "variant": "control",
+      "mode": "quietly_wrong",
+      "expected": "fail",
+      "actual": "fail",
+      "match": true,
+      "path": "results/harbor/warehouse-control-quietly_wrong-20261223T200512-b8560503",
+      "reason": "Task requirements not met"
+    },
+    {
+      "variant": "control",
+      "mode": "stale",
+      "expected": "fail",
+      "actual": "fail",
+      "match": true,
+      "path": "results/harbor/warehouse-control-stale-20261223T200549-31f2648a",
+      "reason": "Task requirements not met"
+    },
+    {
+      "variant": "control",
+      "mode": "crash",
+      "expected": "no_result",
+      "actual": "no_result",
+      "match": true,
+      "path": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7",
+      "reason": "Tool connection lost or service unavailable"
+    }
+  ],
+  "all_match": true
+}

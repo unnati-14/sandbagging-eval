@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.generated/
+.DS_Store
+*.sqlite-wal
+*.sqlite-shm

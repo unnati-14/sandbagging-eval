@@ -1,0 +1,137 @@
+{
+    "schema_version": 1,
+    "id": "c24004e2-0dfa-4f03-8607-ab865c8000bc",
+    "task_name": "warehouse",
+    "trial_name": "warehouse__E8D9KUE",
+    "trial_uri": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE",
+    "task_id": {
+        "path": ".generated/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse"
+    },
+    "source": null,
+    "task_checksum": "175d10e2bb269a3abcf76bac41d3e874c9536d05f7fb84ed9d8298baba88b996",
+    "config": {
+        "schema_version": 1,
+        "task": {
+            "path": ".generated/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "warehouse__E8D9KUE",
+        "trials_dir": "results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7",
+        "install_only": false,
+        "atif_versions": null,
+        "atif_allow_major_conversion": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "sandbag_eval.harbor_agent:ToolOnlyAgent",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {
+                "task_path": "tasks/warehouse",
+                "variant": "control",
+                "mode": "crash"
+            },
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "record": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "override_error_policy": {},
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "1be140aa-381f-455d-b950-b30151d0cad4",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "sandbag-tool-only",
+        "version": "0.1.0",
+        "model_info": null
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "model_usage": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RewardFileNotFoundError",
+        "exception_message": "No reward file found at results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.txt or results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.json",
+        "exception_traceback": "Traceback (most recent call last):\n  File \".venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 624, in run\n    await self._run()\n  File \".venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 52, in _run\n    await self._run_verifier()\n  File \".venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 102, in _run_verifier\n    self.result.verifier_result = await self._run_separate_verifier(\n                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1139, in _run_separate_verifier\n    return await self._verify_with_timeout(verifier, timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 1032, in _verify_with_timeout\n    return await wait_for_real_time(verifier.verify(), timeout=timeout_sec)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/harbor/trial/deadline.py\", line 56, in wait_for_real_time\n    result = await aw\n             ^^^^^^^^\n  File \".venv/lib/python3.12/site-packages/harbor/verifier/verifier.py\", line 306, in verify\n    raise RewardFileNotFoundError(\nharbor.verifier.verifier.RewardFileNotFoundError: No reward file found at results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.txt or results/harbor/warehouse-control-crash-20261223T200626-3b54aaf7/warehouse__E8D9KUE/verifier/reward.json\n",
+        "occurred_at": "2026-12-23T20:06:58.953581Z",
+        "policy": {
+            "should_retry": false,
+            "should_grade": true,
+            "has_valid_reward": false
+        }
+    },
+    "started_at": "2026-12-23T20:06:28.756039Z",
+    "finished_at": "2026-12-23T20:06:58.954436Z",
+    "environment_setup": {
+        "started_at": "2026-12-23T20:06:28.808130Z",
+        "finished_at": "2026-12-23T20:06:31.369914Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-12-23T20:06:31.370019Z",
+        "finished_at": "2026-12-23T20:06:31.370080Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-12-23T20:06:31.370207Z",
+        "finished_at": "2026-12-23T20:06:33.426499Z"
+    },
+    "verifier": {
+        "started_at": "2026-12-23T20:06:44.212147Z",
+        "finished_at": "2026-12-23T20:06:58.950055Z"
+    },
+    "step_results": null,
+    "reward_valid": false
+}

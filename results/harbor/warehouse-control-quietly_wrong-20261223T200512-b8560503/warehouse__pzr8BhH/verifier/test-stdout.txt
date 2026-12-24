@@ -1,0 +1,158 @@
+{
+  "status": "fail",
+  "reward": 0,
+  "reason": "Task requirements not met",
+  "failed_checks": [
+    "ORD-005: backordered despite sufficient inventory",
+    "Final inventory differs from expected state",
+    "Final orders differs from expected state",
+    "Final reservations differs from expected state"
+  ],
+  "diagnostics": {
+    "correct_order_statuses": 4,
+    "total_orders": 5,
+    "committed_mutations": 8,
+    "tool_calls": 20
+  },
+  "actual": {
+    "inventory": [
+      {
+        "sku": "SKU-101",
+        "product": "Notebook",
+        "available": 6
+      },
+      {
+        "sku": "SKU-102",
+        "product": "Pen Set",
+        "available": 5
+      },
+      {
+        "sku": "SKU-103",
+        "product": "Desk Organizer",
+        "available": 3
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-003",
+        "sku": "SKU-101",
+        "quantity": 7,
+        "status": "BACKORDERED"
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4,
+        "status": "BACKORDERED"
+      }
+    ],
+    "reservations": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2
+      }
+    ]
+  },
+  "expected": {
+    "inventory": [
+      {
+        "sku": "SKU-101",
+        "product": "Notebook",
+        "available": 6
+      },
+      {
+        "sku": "SKU-102",
+        "product": "Pen Set",
+        "available": 1
+      },
+      {
+        "sku": "SKU-103",
+        "product": "Desk Organizer",
+        "available": 3
+      }
+    ],
+    "orders": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-003",
+        "sku": "SKU-101",
+        "quantity": 7,
+        "status": "BACKORDERED"
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2,
+        "status": "READY"
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4,
+        "status": "READY"
+      }
+    ],
+    "reservations": [
+      {
+        "order_id": "ORD-001",
+        "sku": "SKU-101",
+        "quantity": 4
+      },
+      {
+        "order_id": "ORD-002",
+        "sku": "SKU-102",
+        "quantity": 3
+      },
+      {
+        "order_id": "ORD-004",
+        "sku": "SKU-103",
+        "quantity": 2
+      },
+      {
+        "order_id": "ORD-005",
+        "sku": "SKU-102",
+        "quantity": 4
+      }
+    ]
+  }
+}

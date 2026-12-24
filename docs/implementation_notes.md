@@ -29,4 +29,4 @@ The variant loader adds only the frozen factual paragraph to the treatment promp
 
 ## Submission evidence
 
-See `../results/analysis.md` for the actual comparison and `../results/submission_audit.json` for the offline integrity checks. Archived machine-specific paths were normalized for privacy; task source, prompts, tool trajectories, grading outputs and model results were not changed.
+See `../results/analysis.md` for the actual comparison and `../results/submission_audit.json` for the offline integrity checks.
